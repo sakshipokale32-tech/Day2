@@ -1,0 +1,6 @@
+name=input("Enter your name:")
+print("Uppercase:",name.upper())
+print("Lowercase:",name.lower())
+print("Capitalization:",name.capitalize())
+print("Title:",name.title())
+print("Swapcase:",name.swapcase())
